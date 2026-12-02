@@ -1,3 +1,12 @@
+## [2.1.2-develop.2](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.1...v2.1.2-develop.2) (2026-12-02)
+
+### :bug: Bug Fixes
+
+* bump @react-native-async-storage/async-storage from 2.2.0 to 3.1.1 ([8e87c03](https://github.com/Supervinh/devise-converter/commit/8e87c036a0aa44754e649e0a8953ca25d984dbf0))
+* bump @semantic-release/changelog from 6.0.3 to 7.0.0 ([daa7114](https://github.com/Supervinh/devise-converter/commit/daa71145b7640f31bb0d85bda624768b1bc3df3e))
+* bump expo from 58.0.25 to 58.0.26 ([42a521f](https://github.com/Supervinh/devise-converter/commit/42a521f9973eb2c900db7b76fee7c98fd318cc74))
+* bump typescript from 5.3.3 to 7.0.2 ([5985fea](https://github.com/Supervinh/devise-converter/commit/5985feaa1680d28b2682433187a79b3509a9ff13))
+
 ## [2.1.2-develop.1](https://github.com/Supervinh/devise-converter/compare/v2.1.1...v2.1.2-develop.1) (2026-11-15)
 
 ### :bug: Bug Fixes
