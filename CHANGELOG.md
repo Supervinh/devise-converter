@@ -1,3 +1,14 @@
+## [2.1.2-develop.3](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.2...v2.1.2-develop.3) (2026-12-03)
+
+### :bug: Bug Fixes
+
+* bump @babel/core from 8.1.2 to 8.1.4 ([b9d2845](https://github.com/Supervinh/devise-converter/commit/b9d2845349cb6da54135a1096d409de72a62e53a))
+* bump @types/react from 19.3.0 to 19.3.3 ([050e191](https://github.com/Supervinh/devise-converter/commit/050e1918b068601643929b9a4027be1352eb67cd))
+* bump actions/setup-java from 5 to 6 ([7e54027](https://github.com/Supervinh/devise-converter/commit/7e540273b5e9f94a907f3b6b7c4058f4efbf6062))
+* bump expo from 58.0.26 to 58.1.0 ([80f1e4f](https://github.com/Supervinh/devise-converter/commit/80f1e4f8ba56231615a58614624fa08af3506ca5))
+* bump node version ([a6fee16](https://github.com/Supervinh/devise-converter/commit/a6fee16021d900f97d0ee59cd91204ad6620efe1))
+* bump semantic-release from 25.0.9 to 26.0.1 ([5b5bc30](https://github.com/Supervinh/devise-converter/commit/5b5bc30b6ceb7a1d800e583e8453c21b70ee30e1))
+
 ## [2.1.2-develop.2](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.1...v2.1.2-develop.2) (2026-12-02)
 
 ### :bug: Bug Fixes
