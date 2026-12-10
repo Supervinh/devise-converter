@@ -1,3 +1,40 @@
+## [2.1.2-develop.4](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.3...v2.1.2-develop.4) (2026-12-10)
+
+### :bug: Bug Fixes
+
+* bump @babel/core from 8.1.4 to 8.1.5 ([89cfc63](https://github.com/Supervinh/devise-converter/commit/89cfc63c2c0bb22f8904c5e3af25008dfaecde99))
+* bump @react-navigation/native from 7.5.2 to 7.5.3 ([1bde674](https://github.com/Supervinh/devise-converter/commit/1bde674bbff6ec9bd280c968b9f123a204834a99))
+* bump @react-navigation/native-stack from 7.21.1 to 7.21.2 ([6cb361b](https://github.com/Supervinh/devise-converter/commit/6cb361b026697771a694b9bcf6abf9a236c433fa))
+* bump expo from 58.1.0 to 58.1.1 ([15ae527](https://github.com/Supervinh/devise-converter/commit/15ae527d645857b2f3d800f766aac734580b13d1))
+* bump react-native-screens from 4.30.1 to 4.31.0 ([453c408](https://github.com/Supervinh/devise-converter/commit/453c408f81c5d5c9066529963b7b6e231f0be36e))
+* bump terser ([02b2d0c](https://github.com/Supervinh/devise-converter/commit/02b2d0cbcdecad3786b69bf77f017c5cdaba1dd2))
+
+## [2.1.2-develop.3](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.2...v2.1.2-develop.3) (2026-12-03)
+
+### :bug: Bug Fixes
+
+* bump @babel/core from 8.1.2 to 8.1.4 ([b9d2845](https://github.com/Supervinh/devise-converter/commit/b9d2845349cb6da54135a1096d409de72a62e53a))
+* bump @types/react from 19.3.0 to 19.3.3 ([050e191](https://github.com/Supervinh/devise-converter/commit/050e1918b068601643929b9a4027be1352eb67cd))
+* bump actions/setup-java from 5 to 6 ([7e54027](https://github.com/Supervinh/devise-converter/commit/7e540273b5e9f94a907f3b6b7c4058f4efbf6062))
+* bump expo from 58.0.26 to 58.1.0 ([80f1e4f](https://github.com/Supervinh/devise-converter/commit/80f1e4f8ba56231615a58614624fa08af3506ca5))
+* bump node version ([a6fee16](https://github.com/Supervinh/devise-converter/commit/a6fee16021d900f97d0ee59cd91204ad6620efe1))
+* bump semantic-release from 25.0.9 to 26.0.1 ([5b5bc30](https://github.com/Supervinh/devise-converter/commit/5b5bc30b6ceb7a1d800e583e8453c21b70ee30e1))
+
+## [2.1.2-develop.2](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.1...v2.1.2-develop.2) (2026-12-02)
+
+### :bug: Bug Fixes
+
+* bump @react-native-async-storage/async-storage from 2.2.0 to 3.1.1 ([8e87c03](https://github.com/Supervinh/devise-converter/commit/8e87c036a0aa44754e649e0a8953ca25d984dbf0))
+* bump @semantic-release/changelog from 6.0.3 to 7.0.0 ([daa7114](https://github.com/Supervinh/devise-converter/commit/daa71145b7640f31bb0d85bda624768b1bc3df3e))
+* bump expo from 58.0.25 to 58.0.26 ([42a521f](https://github.com/Supervinh/devise-converter/commit/42a521f9973eb2c900db7b76fee7c98fd318cc74))
+* bump typescript from 5.3.3 to 7.0.2 ([5985fea](https://github.com/Supervinh/devise-converter/commit/5985feaa1680d28b2682433187a79b3509a9ff13))
+
+## [2.1.2-develop.1](https://github.com/Supervinh/devise-converter/compare/v2.1.1...v2.1.2-develop.1) (2026-11-15)
+
+### :bug: Bug Fixes
+
+* update release workflow to include develop branch and upgrade JDK to version 25 ([b7821a8](https://github.com/Supervinh/devise-converter/commit/b7821a83284b56ef7f9b5a60e854d3d8110a9dc4))
+
 ## [2.1.1](https://github.com/Supervinh/devise-converter/compare/v2.1.0...v2.1.1) (2026-11-15)
 
 
