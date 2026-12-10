@@ -2,7 +2,7 @@
   "expo": {
     "name": "Converter",
     "slug": "currency-converter",
-    "version": "2.1.2-develop.3",
+    "version": "2.1.2-develop.4",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "splash": {

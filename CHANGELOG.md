@@ -1,3 +1,14 @@
+## [2.1.2-develop.4](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.3...v2.1.2-develop.4) (2026-12-10)
+
+### :bug: Bug Fixes
+
+* bump @babel/core from 8.1.4 to 8.1.5 ([89cfc63](https://github.com/Supervinh/devise-converter/commit/89cfc63c2c0bb22f8904c5e3af25008dfaecde99))
+* bump @react-navigation/native from 7.5.2 to 7.5.3 ([1bde674](https://github.com/Supervinh/devise-converter/commit/1bde674bbff6ec9bd280c968b9f123a204834a99))
+* bump @react-navigation/native-stack from 7.21.1 to 7.21.2 ([6cb361b](https://github.com/Supervinh/devise-converter/commit/6cb361b026697771a694b9bcf6abf9a236c433fa))
+* bump expo from 58.1.0 to 58.1.1 ([15ae527](https://github.com/Supervinh/devise-converter/commit/15ae527d645857b2f3d800f766aac734580b13d1))
+* bump react-native-screens from 4.30.1 to 4.31.0 ([453c408](https://github.com/Supervinh/devise-converter/commit/453c408f81c5d5c9066529963b7b6e231f0be36e))
+* bump terser ([02b2d0c](https://github.com/Supervinh/devise-converter/commit/02b2d0cbcdecad3786b69bf77f017c5cdaba1dd2))
+
 ## [2.1.2-develop.3](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.2...v2.1.2-develop.3) (2026-12-03)
 
 ### :bug: Bug Fixes
