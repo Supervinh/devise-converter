@@ -1,3 +1,9 @@
+## [2.1.3](https://github.com/Supervinh/devise-converter/compare/v2.1.2...v2.1.3) (2026-12-13)
+
+### :bug: Bug Fixes
+
+* bump cross-spawn ([0087fdb](https://github.com/Supervinh/devise-converter/commit/0087fdb5e2e6ff2420c9191e5da8c1474cfcc543))
+
 ## [2.1.2](https://github.com/Supervinh/devise-converter/compare/v2.1.1...v2.1.2) (2026-12-13)
 
 * **release:** 2.1.2-develop.1 [skip ci] ([cb10521](https://github.com/Supervinh/devise-converter/commit/cb10521af6831c9f24ec0e3e2fa17767adc3328b))
