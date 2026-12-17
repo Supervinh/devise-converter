@@ -1,3 +1,13 @@
+## [2.1.2-develop.5](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.4...v2.1.2-develop.5) (2026-12-17)
+
+### :bug: Bug Fixes
+
+* bump @semantic-release/changelog from 7.0.0 to 8.0.0 ([0fa4c8a](https://github.com/Supervinh/devise-converter/commit/0fa4c8a88f853c91214a4448c4368c0a77b9803c))
+* bump @semantic-release/git from 11.0.1 to 12.0.0 ([c52a628](https://github.com/Supervinh/devise-converter/commit/c52a6285841b10d9e3cec9f79c5aa95ddf169eb0))
+* bump @semantic-release/github from 12.0.11 to 13.0.0 ([2ebe8f6](https://github.com/Supervinh/devise-converter/commit/2ebe8f61ecbcc55b37536b89879c3969175fe75e))
+* bump expo from 58.1.1 to 59.0.1 ([8012362](https://github.com/Supervinh/devise-converter/commit/801236246f5d4a9a845b19499cc30997e395e1e5))
+* bump expo-status-bar from 58.0.5 to 58.0.6 ([d4b31c8](https://github.com/Supervinh/devise-converter/commit/d4b31c81b811af3434fa2ebf5a79478ffa901c19))
+
 ## [2.1.2-develop.4](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.3...v2.1.2-develop.4) (2026-12-10)
 
 ### :bug: Bug Fixes
