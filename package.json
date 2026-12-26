@@ -32,7 +32,7 @@
     "@semantic-release/github": "13.0.2",
     "@types/react": "~19.3.3",
     "conventional-changelog-conventionalcommits": "9.3.1",
-    "semantic-release": "26.0.1",
+    "semantic-release": "26.0.3",
     "typescript": "~7.1.2"
   }
 }
