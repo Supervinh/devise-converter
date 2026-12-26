@@ -1,3 +1,13 @@
+## [2.1.2-develop.6](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.5...v2.1.2-develop.6) (2026-12-26)
+
+### :bug: Bug Fixes
+
+* bump @babel/core from 8.1.5 to 8.1.9 ([94ac5d8](https://github.com/Supervinh/devise-converter/commit/94ac5d802be1f0917637fd7eb608d3c74256d10f))
+* bump @semantic-release/exec from 7.1.0 to 8.0.1 ([271557e](https://github.com/Supervinh/devise-converter/commit/271557eeaae0ee6c459f0e8ea5ec1cd6bfe17d8a))
+* bump @semantic-release/github from 13.0.0 to 13.0.2 ([ddb6d13](https://github.com/Supervinh/devise-converter/commit/ddb6d13a76c42fef64cd3122042f5af8fba9b58f))
+* bump semantic-release from 26.0.1 to 26.0.3 ([49743c4](https://github.com/Supervinh/devise-converter/commit/49743c4b468f01ef4f051124d70723bed677d29b))
+* bump typescript from 7.0.2 to 7.1.2 ([0829b68](https://github.com/Supervinh/devise-converter/commit/0829b685f8560878b8ef2a507359577e809c1de8))
+
 ## [2.1.2-develop.5](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.4...v2.1.2-develop.5) (2026-12-17)
 
 ### :bug: Bug Fixes
