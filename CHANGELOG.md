@@ -1,3 +1,21 @@
+## [2.1.4-develop.1](https://github.com/Supervinh/devise-converter/compare/v2.1.3...v2.1.4-develop.1) (2026-12-27)
+
+* **release:** 2.1.2-develop.5 [skip ci] ([1b382a6](https://github.com/Supervinh/devise-converter/commit/1b382a6ad8e03845b37021b9eead17baa410f40a))
+* **release:** 2.1.2-develop.6 [skip ci] ([c30367e](https://github.com/Supervinh/devise-converter/commit/c30367eec21ccd60f991750bf86c4d2992e5fecd))
+
+### :bug: Bug Fixes
+
+* bump @babel/core from 8.1.5 to 8.1.9 ([94ac5d8](https://github.com/Supervinh/devise-converter/commit/94ac5d802be1f0917637fd7eb608d3c74256d10f))
+* bump @semantic-release/changelog from 7.0.0 to 8.0.0 ([0fa4c8a](https://github.com/Supervinh/devise-converter/commit/0fa4c8a88f853c91214a4448c4368c0a77b9803c))
+* bump @semantic-release/exec from 7.1.0 to 8.0.1 ([271557e](https://github.com/Supervinh/devise-converter/commit/271557eeaae0ee6c459f0e8ea5ec1cd6bfe17d8a))
+* bump @semantic-release/git from 11.0.1 to 12.0.0 ([c52a628](https://github.com/Supervinh/devise-converter/commit/c52a6285841b10d9e3cec9f79c5aa95ddf169eb0))
+* bump @semantic-release/github from 12.0.11 to 13.0.0 ([2ebe8f6](https://github.com/Supervinh/devise-converter/commit/2ebe8f61ecbcc55b37536b89879c3969175fe75e))
+* bump @semantic-release/github from 13.0.0 to 13.0.2 ([ddb6d13](https://github.com/Supervinh/devise-converter/commit/ddb6d13a76c42fef64cd3122042f5af8fba9b58f))
+* bump expo from 58.1.1 to 59.0.1 ([8012362](https://github.com/Supervinh/devise-converter/commit/801236246f5d4a9a845b19499cc30997e395e1e5))
+* bump expo-status-bar from 58.0.5 to 58.0.6 ([d4b31c8](https://github.com/Supervinh/devise-converter/commit/d4b31c81b811af3434fa2ebf5a79478ffa901c19))
+* bump semantic-release from 26.0.1 to 26.0.3 ([49743c4](https://github.com/Supervinh/devise-converter/commit/49743c4b468f01ef4f051124d70723bed677d29b))
+* bump typescript from 7.0.2 to 7.1.2 ([0829b68](https://github.com/Supervinh/devise-converter/commit/0829b685f8560878b8ef2a507359577e809c1de8))
+
 ## [2.1.2-develop.6](https://github.com/Supervinh/devise-converter/compare/v2.1.2-develop.5...v2.1.2-develop.6) (2026-12-26)
 
 ### :bug: Bug Fixes
