@@ -1,6 +1,6 @@
 {
   "name": "currency-converter",
-  "version": "2.1.5-develop.1",
+  "version": "2.1.5",
   "main": "index.tsx",
   "scripts": {
     "start": "expo start",
