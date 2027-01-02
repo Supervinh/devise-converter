@@ -1,3 +1,18 @@
+## [2.1.4-develop.2](https://github.com/Supervinh/devise-converter/compare/v2.1.4-develop.1...v2.1.4-develop.2) (2027-01-02)
+
+* **release:** 2.1.4 [skip ci] ([ebe7fad](https://github.com/Supervinh/devise-converter/commit/ebe7fad80f8f41a59be70596d7ede999f83e611e))
+
+### :bug: Bug Fixes
+
+* bump @expo/metro-runtime from 58.0.18 to 58.0.19 ([cf6ea1a](https://github.com/Supervinh/devise-converter/commit/cf6ea1a799c9fa1bdd7842bfc7423a5f8f4abe35))
+* bump @react-native-async-storage/async-storage from 3.1.1 to 3.2.1 ([fb839de](https://github.com/Supervinh/devise-converter/commit/fb839de3d8ae37b20eee1c3771590f064c0614ac))
+* bump @react-navigation/native-stack from 7.21.2 to 7.22.0 ([4503b79](https://github.com/Supervinh/devise-converter/commit/4503b79b86ebab6977db1e27e9c7f9c242e683a0))
+* bump @types/react from 19.3.3 to 19.3.4 ([e2015fe](https://github.com/Supervinh/devise-converter/commit/e2015fee8032f956a335f496c65dfae82ec9b179))
+* bump expo from 59.0.1 to 59.0.7 ([3eb2688](https://github.com/Supervinh/devise-converter/commit/3eb2688ae7179129da6910a8a968a82dbfe9c6ac))
+* bump react-native from 0.88.1 to 0.89.1 ([3c34059](https://github.com/Supervinh/devise-converter/commit/3c340597b57cac327a113f3ebbaa0295fefe0bdd))
+* bump react-native-web from 0.21.4 to 0.22.0 ([606c40e](https://github.com/Supervinh/devise-converter/commit/606c40ea13cf4949bd4b6244bb12ed7733e8588d))
+* bump ua-parser-js ([1804248](https://github.com/Supervinh/devise-converter/commit/1804248f1de0b7e9ad71f43d64338fe7c9e8e05f))
+
 ## [2.1.4](https://github.com/Supervinh/devise-converter/compare/v2.1.3...v2.1.4) (2026-12-27)
 
 * **release:** 2.1.2-develop.5 [skip ci] ([1b382a6](https://github.com/Supervinh/devise-converter/commit/1b382a6ad8e03845b37021b9eead17baa410f40a))
