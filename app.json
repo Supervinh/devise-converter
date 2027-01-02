@@ -2,7 +2,7 @@
   "expo": {
     "name": "Converter",
     "slug": "currency-converter",
-    "version": "2.1.4",
+    "version": "2.1.5-develop.1",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "splash": {
@@ -17,7 +17,7 @@
         "backgroundColor": "#0a0a0f"
       },
       "package": "com.yourname.currencyconverter",
-      "versionCode": 20104
+      "versionCode": 20105
     }
   }
 }
